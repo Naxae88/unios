@@ -1,0 +1,90 @@
+{
+  "format": "unios-package",
+  "version": 1,
+  "subject": {
+    "name": "Összehasonlító politológia – minta",
+    "semester": "Minta félév",
+    "topics": [
+      {
+        "title": "Politikai rendszerek",
+        "notes": "# Politikai rendszerek\n**Parlamentáris rendszer:** a kormány politikailag felelős a parlamentnek.\n**Prezidenciális rendszer:** az elnök és a törvényhozás külön mandátummal rendelkezik.",
+        "glossary": [
+          {
+            "term": "Konstruktív bizalmatlansági indítvány",
+            "definition": "A kormányfő leváltása az utód egyidejű megválasztásával."
+          },
+          {
+            "term": "David Easton",
+            "definition": "Input–output modell",
+            "category": "person"
+          },
+          {
+            "term": "Giovanni Sartori",
+            "definition": "Pártrendszerek tipológiája",
+            "category": "person"
+          },
+          {
+            "term": "Input–output modell",
+            "definition": "A politikai rendszer bemeneteinek és kimeneteinek modellje.",
+            "category": "theory"
+          }
+        ],
+        "cards": [
+          {
+            "front": "Kihez köthető az input–output modell?",
+            "back": "David Easton",
+            "priority": 3
+          },
+          {
+            "front": "Mi a konstruktív bizalmatlansági indítvány?",
+            "back": "A kormányfő leváltása az utód egyidejű megválasztásával."
+          },
+          {
+            "front": "Mi a parlamentáris rendszer egyik alapvonása?",
+            "back": "A kormány politikai felelőssége a parlament előtt."
+          }
+        ],
+        "questions": [
+          {
+            "type": "choice",
+            "question": "Kihez köthető az input–output modell?",
+            "options": [
+              "David Easton",
+              "Giovanni Sartori",
+              "Max Weber",
+              "Samuel Huntington"
+            ],
+            "answer": 0
+          },
+          {
+            "type": "truefalse",
+            "question": "A konstruktív bizalmatlansági indítvány az utód egyidejű megválasztását igényli.",
+            "answer": true
+          },
+          {
+            "type": "matching",
+            "question": "Párosítsd a szerzőket és fogalmakat!",
+            "pairs": [
+              {
+                "left": "Easton",
+                "right": "Input–output modell"
+              },
+              {
+                "left": "Sartori",
+                "right": "Pártrendszerek tipológiája"
+              }
+            ]
+          },
+          {
+            "type": "short",
+            "question": "Kihez köthető az input–output modell?",
+            "answers": [
+              "David Easton",
+              "Easton"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
