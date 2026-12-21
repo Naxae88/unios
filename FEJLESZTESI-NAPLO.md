@@ -116,3 +116,8 @@ Kereső, tantárgybeállítások, jegyzetkönyvjelző, betűméret, eseménymás
 - Gemini integráció, PDF/TXT/PPTX szöveg, előnézet és hozzáfűzés.
 - Külön telepítendő SQL és Edge Function; 10/fiók és 450/projekt napi kérés.
 - Böngészős és élő integrációs teszt szükséges.
+
+## 0.4.3.1 – Studio Fix
+- PDF.js helyi szövegkinyerés, oldalszámláló, szkennelt PDF figyelmeztetés.
+- Edge: egy tartalék modellkérés, külön kvótafoglalással.
+- Élő böngészős teszt szükséges.
