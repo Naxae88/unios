@@ -102,3 +102,9 @@ Később: zárt baráti béta, külön fiókokkal; előtte RLS- és adatvédelmi
 - Nagyobb mutatók, 30/90/180 napos aktivitásnézet, CSS átmenetek.
 - Fókuszlogika és három új tanulási mód nem része a kiadásnak.
 - JS szintaxis ellenőrizve. Éles GitHub/Supabase és vizuális eszközteszt még szükséges. Az animációk teljes listája nem külön tesztelt; egyes átmenetek általános CSS animációk.
+
+## v0.4.1 – Usability Update
+- Tartós kék logóvonal, 1,5 s animáció; dátum az oldalsávban, mobilon rejtve.
+- Eseményelőnézet, magasabb napablak, tantárgy szerinti témakörválasztás.
+- Háromoszlopos áttekintés, tantárgylista és hőtérkép eltávolítása; adatok megőrzése.
+- JavaScript szintaktikai ellenőrzés; éles böngészős és felhőteszt szükséges.
