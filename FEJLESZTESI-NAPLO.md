@@ -111,3 +111,8 @@ Később: zárt baráti béta, külön fiókokkal; előtte RLS- és adatvédelmi
 
 ## v0.4.2 – Quality of Life
 Kereső, tantárgybeállítások, jegyzetkönyvjelző, betűméret, eseménymásolás, tervelőnézet, témakörtörlés visszavonása, exportemlékeztető és utolsó tantárgynézet folytatása. Böngészős és felhőteszt szükséges.
+
+## v0.4.3 Studio Alpha
+- Gemini integráció, PDF/TXT/PPTX szöveg, előnézet és hozzáfűzés.
+- Külön telepítendő SQL és Edge Function; 10/fiók és 450/projekt napi kérés.
+- Böngészős és élő integrációs teszt szükséges.
