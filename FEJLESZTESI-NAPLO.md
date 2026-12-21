@@ -108,3 +108,6 @@ Később: zárt baráti béta, külön fiókokkal; előtte RLS- és adatvédelmi
 - Eseményelőnézet, magasabb napablak, tantárgy szerinti témakörválasztás.
 - Háromoszlopos áttekintés, tantárgylista és hőtérkép eltávolítása; adatok megőrzése.
 - JavaScript szintaktikai ellenőrzés; éles böngészős és felhőteszt szükséges.
+
+## v0.4.2 – Quality of Life
+Kereső, tantárgybeállítások, jegyzetkönyvjelző, betűméret, eseménymásolás, tervelőnézet, témakörtörlés visszavonása, exportemlékeztető és utolsó tantárgynézet folytatása. Böngészős és felhőteszt szükséges.
